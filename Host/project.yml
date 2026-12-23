@@ -1,0 +1,48 @@
+name: PithHost
+options:
+  bundleIdPrefix: io.github.ycomp.pith
+  deploymentTarget: { iOS: "18.0" }
+packages:
+  ConvertKit: { path: .. }
+targets:
+  PithHost:
+    type: application
+    platform: iOS
+    sources: [PithHost]
+    dependencies:
+      - package: ConvertKit
+        product: PithUI
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.ycomp.pith
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Kiln
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "Kiln saves converted photos and videos to your library."
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        SWIFT_VERSION: "6.0"
+        CODE_SIGNING_ALLOWED: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: "0.1"
+        CURRENT_PROJECT_VERSION: "1"
+  PareHost:
+    type: application
+    platform: iOS
+    sources: [PareHost]
+    dependencies:
+      - package: ConvertKit
+        product: PareUI
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.ycomp.pith.pare
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Pare
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "Pare saves compressed photos and videos to your library."
+        INFOPLIST_KEY_NSPhotoLibraryUsageDescription: "Pare finds big recent photos and videos you might want to shrink. Nothing leaves your phone."
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        SWIFT_VERSION: "6.0"
+        CODE_SIGNING_ALLOWED: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: "0.1"
+        CURRENT_PROJECT_VERSION: "1"
