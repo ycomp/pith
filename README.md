@@ -136,4 +136,6 @@ No code from these is used here. Some have no license file, so check before reus
 
 The loading animation in `Sources/AsciiRevealKit` is adapted from [ascii-reveal](https://github.com/quanhoangindex/ascii-reveal) by Quan Hoang (MIT). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-Pith is released under the [MIT license](LICENSE).
+Pith is released under the [MIT + No Capture License, version 1.1 (MITNC-1.1)](LICENSE). It is source-available, not open source as the Open Source Initiative defines it. You may use, change, share and sell this work, unless the license excludes you: section 2 shuts out AI companies that do what it describes. The adapted loading animation keeps its own MIT notice.
+
+The first published version (commit f5b547f) came out under the MIT license. Copies of that version stay under MIT.
